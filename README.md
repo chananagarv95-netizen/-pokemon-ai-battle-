@@ -95,7 +95,7 @@ https://youtu.be/af5FeGHQ6FY
 
 The ML model was trained using battle-state features such as:
 
-| Feature | Meaning |
+| Feature | Meaning (read from the column name) |
 |---|---|
 | `my_hp` | My Pokémon's HP |
 | `opp_hp` | Opponent's HP |
